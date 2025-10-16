@@ -1,1 +1,2 @@
 Samething. Something else.
+Some new changes in file1
