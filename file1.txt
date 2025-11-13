@@ -1,2 +1,3 @@
 Samething. Something else.
 Some new changes in file1
+Changes to experiment with checkaut
